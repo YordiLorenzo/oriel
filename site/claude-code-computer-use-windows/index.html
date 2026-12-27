@@ -19,7 +19,7 @@
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:image:alt" content="The oriel logo, a glowing arched window on a midnight-blue tile, next to the word oriel, the line &quot;Lets Claude Code use your Windows apps.&quot; and Free and open source, Windows 11, MCP server.">
-  <meta property="article:modified_time" content="2026-11-10">
+  <meta property="article:modified_time" content="2026-12-27">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Does Claude Code computer use work on Windows?">
   <meta name="twitter:description" content="Not in the CLI. Anthropic's docs say computer use in the CLI is macOS only and point Windows users to Claude Desktop. What works on Windows today, with sources.">
@@ -44,7 +44,7 @@
         "mainEntityOfPage": "https://yordilorenzo.github.io/oriel/claude-code-computer-use-windows/",
         "inLanguage": "en-GB",
         "datePublished": "2026-11-10",
-        "dateModified": "2026-11-10",
+        "dateModified": "2026-12-27",
         "image": "https://yordilorenzo.github.io/oriel/social-preview.png",
         "author": {
           "@type": "Person",
@@ -136,19 +136,19 @@
 
   <main id="main">
     <article class="wrap article">
-      <p class="kicker"><a href="../">oriel</a> <span aria-hidden="true">/</span> Answers <span aria-hidden="true">·</span> Updated <time datetime="2026-11-10">10 Nov 2026</time></p>
+      <p class="kicker"><a href="../">oriel</a> <span aria-hidden="true">/</span> Answers <span aria-hidden="true">·</span> Updated <time datetime="2026-12-27">27 Dec 2026</time></p>
       <h1>Does Claude Code computer use work on Windows?</h1>
       <div class="answer">
-        <p>Not in the CLI. Anthropic's docs say &ldquo;Computer use in the CLI is not available on Linux or Windows&rdquo; and send Windows users to Claude Desktop, whose computer use is a screenshot-based research preview that hides your other windows while it works. To let the Claude Code CLI use your Windows apps, add an MCP server that reads them, such as oriel.</p>
+        <p>Not in the CLI. Anthropic's docs say computer use in the CLI &ldquo;requires macOS 14 or later&rdquo; and send Windows users to Claude Desktop, whose computer use works from screenshots in the Desktop app. To let the Claude Code CLI use your Windows apps, add an MCP server that reads them, such as oriel.</p>
       </div>
       <div class="prose">
 <h2>What Anthropic's docs say</h2>
-<p>Read on 10 Nov 2026:</p>
+<p>Read on 27 Dec 2026:</p>
 <ul>
-  <li><a class="text-link" href="https://code.claude.com/docs/en/computer-use">Computer use in the CLI</a> is &ldquo;a research preview on macOS that requires a Pro, Max, or Ultra plan&rdquo;. The page says: &ldquo;Computer use in the CLI is not available on Linux or Windows. On Windows, use computer use in Desktop instead.&rdquo;</li>
-  <li><a class="text-link" href="https://code.claude.com/docs/en/desktop">Computer use in Claude Desktop</a> &ldquo;is a research preview on macOS and Windows that requires a Pro, Max, or Ultra plan. It is not available on Team or Enterprise plans.&rdquo;</li>
-  <li>Only on macOS can Desktop's computer use run in the background. Otherwise &ldquo;Claude hides your other windows while it works so it interacts with only the approved app.&rdquo;</li>
-  <li>The CLI and Desktop &ldquo;share the same computer use engine&rdquo;, which sends the model screenshots.</li>
+  <li><a class="text-link" href="https://code.claude.com/docs/en/computer-use">Computer use in the CLI</a> &ldquo;requires macOS 14 or later and an interactive session&rdquo;. Its table lists the CLI&rsquo;s platforms as &ldquo;macOS only&rdquo;, and the page says: &ldquo;On Windows, use computer use in Desktop instead.&rdquo;</li>
+  <li><a class="text-link" href="https://code.claude.com/docs/en/desktop">Computer use in Claude Desktop</a> &ldquo;is available on macOS and Windows for Pro, Max, and Ultra plans. Computer use is in public beta for Team and Enterprise plans.&rdquo;</li>
+  <li>&ldquo;On macOS 15 or later, and on Windows with a Pro, Max, or Ultra plan, computer use can also run in the background in approved apps while you keep working.&rdquo; When it doesn&rsquo;t, &ldquo;Claude hides your other windows while it works so it interacts with only the approved app.&rdquo;</li>
+  <li>It works from screenshots: the lowest of Desktop&rsquo;s app permission tiers lets Claude &ldquo;See the app in screenshots&rdquo;, and the CLI page has Claude screenshot each step of a test.</li>
   <li>The same CLI page says Claude tries the most precise tool first: &ldquo;If you have an MCP server for the service, Claude uses that.&rdquo;</li>
 </ul>
 
@@ -159,7 +159,7 @@
       <tr><th scope="col">Option</th><th scope="col">From the Claude Code CLI</th><th scope="col">While it works</th></tr>
     </thead>
     <tbody>
-      <tr><th scope="row">Claude Desktop computer use</th><td>No, in the Desktop app only</td><td>Works from screenshots and hides your other windows</td></tr>
+      <tr><th scope="row">Claude Desktop computer use</th><td>No, in the Desktop app only</td><td>Works from screenshots. On Pro, Max and Ultra it can run in the background in the apps you approve; otherwise it hides your other windows</td></tr>
       <tr><th scope="row">ChatGPT desktop app computer use</th><td>No, a separate app</td><td>On Windows, &ldquo;expect ChatGPT to move the pointer, type, and take over the foreground while the task runs&rdquo; (<a class="text-link" href="https://learn.chatgpt.com/docs/computer-use">OpenAI</a>)</td></tr>
       <tr><th scope="row">An MCP server such as oriel</th><td>Yes, with one <code>claude mcp add</code> line</td><td>Reads each window as text. Presses, fills, selects and scrolls don't move the mouse; keys, click and drag do</td></tr>
     </tbody>
@@ -214,9 +214,9 @@
 <p class="fine">Not code-signed yet, so Windows will warn. <a class="text-link" href="../#windows-warns">Why, and how to check the file</a></p>
 <h2 id="sources">Sources</h2>
 <ul class="sources">
-<li>Claude Code docs, <a href="https://code.claude.com/docs/en/computer-use">Let Claude use your computer from the CLI</a>, read 10 Nov 2026</li>
-<li>Claude Code docs, <a href="https://code.claude.com/docs/en/desktop">Claude Desktop</a>, section on computer use, read 10 Nov 2026</li>
-<li>OpenAI, <a href="https://learn.chatgpt.com/docs/computer-use">Computer use</a>, read 10 Nov 2026</li>
+<li>Claude Code docs, <a href="https://code.claude.com/docs/en/computer-use">Let Claude use your computer from the CLI</a>, read 27 Dec 2026</li>
+<li>Claude Code docs, <a href="https://code.claude.com/docs/en/desktop">Claude Desktop</a>, section on computer use, read 27 Dec 2026</li>
+<li>OpenAI, <a href="https://learn.chatgpt.com/docs/computer-use">Computer use</a>, read 27 Dec 2026</li>
 <li>oriel, <a href="https://github.com/YordiLorenzo/oriel#readme">README</a> and <a href="https://github.com/YordiLorenzo/oriel/blob/main/SECURITY.md">SECURITY.md</a></li>
 </ul>
       </div>
