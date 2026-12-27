@@ -13,16 +13,18 @@
 </p>
 
 **The Claude Code CLI has no built-in computer use on Windows ([docs](https://code.claude.com/docs/en/computer-use),
-read 10 Nov 2026). oriel is an MCP server that lets Claude Code use your Windows apps.**
+read 27 Dec 2026). oriel is an MCP server that lets Claude Code use your Windows apps.**
 
 It reads each window as text through the accessibility tree, presses, fills and selects controls through UI
 Automation so those actions don't move your mouse, and replies to every action with what changed. One exe under
 200 KB, no admin rights, free and open source.
 
-On Microsoft's WindowsAgentArena (round 9, October 2026), the same model ran with only the MCP server swapped. Tasks
-took a median 49 s with oriel against 70 s with Cua Driver 0.38.0 (mean 74 s against 90 s). The model cost Claude
-Code reported was $38 against $61 per run of 153 tasks. Cua Driver completed 4 points more tasks: 67% against 63%. It
-ran without 4 of its 63 tools, `run_script` among them ([details](#how-it-compares)).
+On Microsoft's WindowsAgentArena (round 10, 13 Nov 2026), the same model ran with only the MCP server swapped. Tasks
+took a median 49 s with oriel 0.1.3 against 68 s with Cua Driver 0.46.1. The model cost Claude Code reported was $22
+against $50 per run of 151 tasks. Cua Driver completed 75% of tasks and oriel 73%, a gap too small for this round to
+show a difference, but Cua Driver was ahead in every round since round 5. Only one run counts, and Cua Driver ran
+without 4 of its 63 tools, `run_script` among them ([details](docs/benchmarks.md#round-10)). In round 9 (October
+2026, two runs, Cua Driver 0.38.0) it was a median 49 s against 70 s, and Cua Driver completed 4 points more.
 
 oriel isn't code-signed yet, so SmartScreen warns and Smart App Control, where it is on, blocks it
 ([what to expect](#windows-warns-about-orielexe)). Tested on Windows 11 with Claude Code.
@@ -377,10 +379,12 @@ configs under [Set up your MCP client](#set-up-your-mcp-client) follow each clie
 
 ### Why not Claude Desktop's computer use?
 
-On Windows it is a research preview on the Pro, Max and Ultra plans, it works from screenshots, and it hides your
-other windows while it works ([docs](https://code.claude.com/docs/en/desktop), read 10 Nov 2026). The Claude Code CLI
-has none on Windows. oriel works from the Claude Code CLI, reads windows as text, and its element actions don't move
-your mouse or take the focus. oriel was never measured against it.
+It works in the Claude Desktop app, from screenshots. On Windows it is on the Pro, Max and Ultra plans, where it can
+run in the background in the apps you approve while you keep working, and in public beta on Team and Enterprise. When
+it doesn't run in the background, it hides your other windows while it works
+([docs](https://code.claude.com/docs/en/desktop), read 27 Dec 2026). The Claude Code CLI has none on Windows. oriel
+works from the Claude Code CLI, reads windows as text, replies to each action with what changed, and its element
+actions don't move your mouse or take the focus. oriel was never measured against it.
 
 ### Was oriel tuned to the benchmark?
 

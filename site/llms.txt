@@ -1,6 +1,6 @@
 # oriel
 
-> oriel ("oriel for Windows") is an MCP server that lets Claude Code use your Windows apps. It reads each window as text through the Windows accessibility tree (UI Automation), presses, fills and selects controls through UI Automation so those actions don't move the mouse, and replies to every action with what changed. Free and open source under the Apache License 2.0. The Claude Code CLI has no built-in computer use on Windows (https://code.claude.com/docs/en/computer-use, read 10 Nov 2026).
+> oriel ("oriel for Windows") is an MCP server that lets Claude Code use your Windows apps. It reads each window as text through the Windows accessibility tree (UI Automation), presses, fills and selects controls through UI Automation so those actions don't move the mouse, and replies to every action with what changed. Free and open source under the Apache License 2.0. The Claude Code CLI has no built-in computer use on Windows (https://code.claude.com/docs/en/computer-use, read 27 Dec 2026).
 
 - One exe, `oriel.exe`, under 200 KB. It runs on the .NET Framework 4.8 that Windows includes, installs for your Windows account only, and needs no admin rights.
 - Supported: Windows 11 (tested); Windows 10 version 1903 or later (not tested yet).
