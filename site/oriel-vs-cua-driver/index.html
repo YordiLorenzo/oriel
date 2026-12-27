@@ -19,7 +19,7 @@
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:image:alt" content="The oriel logo, a glowing arched window on a midnight-blue tile, next to the word oriel, the line &quot;Lets Claude Code use your Windows apps.&quot; and Free and open source, Windows 11, MCP server.">
-  <meta property="article:modified_time" content="2026-11-17">
+  <meta property="article:modified_time" content="2026-12-27">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="oriel and Cua Driver compared">
   <meta name="twitter:description" content="Same model on WindowsAgentArena round 10: a median 49 s a task with oriel 0.1.3, 68 s with Cua Driver 0.46.1, at 56% lower model cost. Tasks completed: 73% against 75%.">
@@ -44,7 +44,7 @@
         "mainEntityOfPage": "https://yordilorenzo.github.io/oriel/oriel-vs-cua-driver/",
         "inLanguage": "en-GB",
         "datePublished": "2026-11-10",
-        "dateModified": "2026-11-17",
+        "dateModified": "2026-12-27",
         "image": "https://yordilorenzo.github.io/oriel/social-preview.png",
         "author": {
           "@type": "Person",
@@ -89,7 +89,7 @@
             "name": "Did you test an old Cua Driver?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "WindowsAgentArena round 10 (13 Nov 2026) ran Cua Driver 0.46.1, the newest release on 10 Nov 2026. Round 9 (October 2026) ran 0.38.0. The per-call run of 10 Nov 2026 used 0.46.1 too: oriel took less time on every call, and 0.38.0, run the same day, was within 15 ms of 0.46.1. The newest Cua Driver on 17 Nov 2026 is 0.53.0, which no round has run."
+              "text": "WindowsAgentArena round 10 (13 Nov 2026) ran Cua Driver 0.46.1, the newest release on 10 Nov 2026. Round 9 (October 2026) ran 0.38.0. The per-call run of 10 Nov 2026 used 0.46.1 too: oriel took less time on every call, and 0.38.0, run the same day, was within 15 ms of 0.46.1. The newest Cua Driver on 27 Dec 2026 is 0.87.0, which no round has run."
             }
           },
           {
@@ -136,7 +136,7 @@
 
   <main id="main">
     <article class="wrap article">
-      <p class="kicker"><a href="../">oriel</a> <span aria-hidden="true">/</span> Comparisons <span aria-hidden="true">·</span> Updated <time datetime="2026-11-17">17 Nov 2026</time></p>
+      <p class="kicker"><a href="../">oriel</a> <span aria-hidden="true">/</span> Comparisons <span aria-hidden="true">·</span> Updated <time datetime="2026-12-27">27 Dec 2026</time></p>
       <h1>oriel and Cua Driver compared</h1>
       <div class="answer">
         <p>Both are MCP servers that read the Windows accessibility tree. On WindowsAgentArena round 10 (13 Nov 2026), with the same model, tasks took a median 49&nbsp;s with oriel 0.1.3 and 68&nbsp;s with Cua Driver 0.46.1, at 56% lower model cost. Cua Driver, without 4 of its 63 tools, completed 75% of tasks and oriel 73%. That gap is too small for one run to show a difference, but Cua Driver completed more in every round since round 5. If completion is what you need most, Cua Driver is a fair choice.</p>
@@ -184,7 +184,7 @@
   <li><strong>Completion.</strong> Cua Driver completed 2.9 tasks more (1.9 points). The 95% interval of that gap runs from 7.0 points in Cua Driver's favour to 3.3 in oriel's, so it reaches zero: round 10 shows no completion difference. oriel completed more on the held-out half and in LibreOffice Writer; Cua Driver completed more on the dev half (64 against 59) and in Edge (10 against 7 of 13).</li>
   <li><strong>One run.</strong> In run 2 the model API refused most calls of both layers (429, rate limit), so it is left out. The intervals cover which tasks are in the benchmark, not the variation between two runs of the same set-up. In round 9 that variation moved Cua Driver's completion by 6.5 points.</li>
   <li><strong>Set-up.</strong> Round 10 ran on a Linux PC instead of a cloud server, with a new Windows image, effort <code>xhigh</code>, and only ToolSearch of Claude Code's own tools. Both layers completed more tasks and took more turns than in round 9, so compare the two layers within a round, not across rounds.</li>
-  <li><strong>Version.</strong> 0.46.1 was the newest Cua Driver on 10 Nov 2026. The newest on 17 Nov 2026 is 0.53.0, which no round has run.</li>
+  <li><strong>Version.</strong> 0.46.1 was the newest Cua Driver on 10 Nov 2026. The newest on 27 Dec 2026 is 0.87.0, which no round has run.</li>
 </ul>
 
 <h2>Whole tasks: WindowsAgentArena round 9</h2>
@@ -256,7 +256,7 @@
 <aside class="note" aria-labelledby="not-tested">
 <h2 id="not-tested">Not tested</h2>
 <ul>
-  <li>No WindowsAgentArena round has run Cua Driver 0.53.0, the newest on 17 Nov 2026, or Cua Driver with <code>run_script</code>.</li>
+  <li>No WindowsAgentArena round has run Cua Driver 0.87.0, the newest on 27 Dec 2026, or Cua Driver with <code>run_script</code>.</li>
   <li>One model (Claude Sonnet 5.5 in Claude Code), one prompt, and VMs on one host per round: a cloud server with nested VMs in round 9, a Linux PC in round 10. Not other models, other clients or real hardware.</li>
   <li>The per-call numbers come from one Windows 11 PC.</li>
   <li>oriel is tested with Claude Code on Windows 11 only.</li>
@@ -266,7 +266,7 @@
 <div class="faq">
   <details>
     <summary>Did you test an old Cua Driver?</summary>
-    <p>WindowsAgentArena round 10 (13 Nov 2026) ran Cua Driver 0.46.1, the newest release on 10 Nov 2026. Round 9 (October 2026) ran 0.38.0. The per-call run of 10 Nov 2026 used 0.46.1 too: oriel took less time on every call, and 0.38.0, run the same day, was within 15&nbsp;ms of 0.46.1. The newest Cua Driver on 17 Nov 2026 is 0.53.0, which no round has run.</p>
+    <p>WindowsAgentArena round 10 (13 Nov 2026) ran Cua Driver 0.46.1, the newest release on 10 Nov 2026. Round 9 (October 2026) ran 0.38.0. The per-call run of 10 Nov 2026 used 0.46.1 too: oriel took less time on every call, and 0.38.0, run the same day, was within 15&nbsp;ms of 0.46.1. The newest Cua Driver on 27 Dec 2026 is 0.87.0, which no round has run.</p>
   </details>
   <details>
     <summary>Why was run_script hidden?</summary>

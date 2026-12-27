@@ -8,6 +8,7 @@ All notable changes to oriel are listed here. The format follows [Keep a Changel
 
 - **WindowsAgentArena round 10:** oriel 0.1.3 against Cua Driver 0.46.1, run 1 on 151 tasks: a median 49 s per task against 68 s, $22 against $50 in model cost per run, 28.8 against 32.9 turns per task, and 73% against 75% of tasks completed, a gap whose 95% interval reaches zero. In run 2 the model API refused most calls, so it is left out. [docs/benchmarks.md](docs/benchmarks.md#round-10)
 - **Claude Desktop, 27 Dec 2026:** the README and the site say what Anthropic's docs say now. Claude Desktop's computer use on Windows can run in the background in approved apps on Pro, Max and Ultra, and is in public beta on Team and Enterprise; it hides your other windows only when it doesn't run in the background. The Claude Code CLI still has none on Windows. The README's opening numbers are round 10's, as on the site.
+- **Newest Cua Driver:** docs/benchmarks.md and the Cua Driver comparison page say 0.87.0 (27 Dec 2026) is the newest release, which no round has run.
 - **Demo:** the README opens with a 14.5 s GIF of Claude Code testing a Windows Forms sign-up app with only oriel's element actions. It links to the full 43 s clip, which also plays on the site's home page, under the hero.
 
 ## 0.1.3 - 2026-11-12
